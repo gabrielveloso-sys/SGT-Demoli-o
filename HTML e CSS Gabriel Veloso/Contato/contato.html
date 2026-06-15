@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SGT Demolições</title>
+    <link rel="stylesheet" href="/Contato/style contato.css">
+</head>
+
+<body>
+
+<header class="barra">
+    <div class="logo">
+        <img src="/SGT.png">
+       
+    </div>
+
+    <nav>
+         <a href="/index.html">Home</a>
+        <a href="/Serviço/servico.html">Serviço</a>
+        <a href="/Projeto/projeto.html">Projetos</a>
+        <a href="/Funcionamento/funcion.html">Funcionamento</a>
+        <a href="/Sobre/sobre.html">Sobre</a>
+        <a href="/Contato/contato.html">Contato</a>
+    </nav>
+</header>
+
+<section class="hero">
+
+    <section class="contato">
+
+    <h2>Solicite seu orçamento</h2>
+
+    <p>
+        Preencha o formulário abaixo e nossa equipe entrará em contato rapidamente.
+    </p>
+
+    <!-- CARDS -->
+
+    <div class="cards-contato">
+
+        <div class="card">
+            <h3>📞 Telefone</h3>
+            <p>(34) 987667-0909</p>
+        </div>
+
+        <div class="card">
+            <h3>💬 WhatsApp</h3>
+            <p>Atendimento rápido</p>
+        </div>
+
+        <div class="card">
+            <h3>📍 Região</h3>
+            <p>Belo Horizonte e região</p>
+        </div>
+
+        <div class="card">
+            <h3>🕒 Horário</h3>
+            <p>Seg à Sáb - 07h às 18h</p>
+        </div>
+
+    </div>
+
+    <!-- FORMULÁRIO -->
+
+    <form class="formulario">
+
+        <div class="linha">
+
+            <div class="input-box">
+                <label>Nome Completo</label>
+                <input type="text" placeholder="Digite seu nome" required>
+            </div>
+
+            <div class="input-box">
+                <label>Telefone</label>
+                <input type="tel" placeholder="(34) 99999-9999" required>
+            </div>
+
+        </div>
+
+        <div class="linha">
+
+            <div class="input-box">
+                <label>Email</label>
+                <input type="email" placeholder="seuemail@gmail.com" required>
+            </div>
+
+            <div class="input-box">
+                <label>Tipo de Serviço</label>
+
+                <select required>
+                    <option>Selecione</option>
+                    <option>Demolição Residencial</option>
+                    <option>Demolição Industrial</option>
+                    <option>Retirada de Entulho</option>
+                    <option>Terraplanagem</option>
+                    <option>Limpeza de Terreno</option>
+                </select>
+
+            </div>
+
+        </div>
+
+        <div class="linha">
+
+            <div class="input-box">
+                <label>Área Aproximada (m²)</label>
+                <input type="number" placeholder="Ex: 250">
+            </div>
+
+            <div class="input-box">
+                <label>Data Desejada</label>
+                <input type="date">
+            </div>
+
+        </div>
+
+        <div class="input-box">
+
+            <label>Como prefere o contato?</label>
+
+            <div class="radio-group">
+
+                <label>
+                    <input type="radio" name="contato" checked>
+                    WhatsApp
+                </label>
+
+                <label>
+                    <input type="radio" name="contato">
+                    Ligação
+                </label>
+
+                <label>
+                    <input type="radio" name="contato">
+                    Email
+                </label>
+
+            </div>
+
+        </div>
+
+        <br>
+
+        <div class="input-box">
+            <label>Envie uma foto da obra</label>
+            <input type="file">
+        </div>
+
+        <br>
+
+        <div class="input-box">
+            <label>Descrição da obra</label>
+
+            <textarea placeholder="Descreva sua obra, localização, tamanho, prazo e outras informações importantes"></textarea>
+        </div>
+
+        <button class="botao-enviar">
+            Solicitar Orçamento
+        </button>
+
+    </form>
+
+</section>
+</body>
+</html>

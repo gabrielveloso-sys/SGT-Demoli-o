@@ -1,0 +1,195 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+
+body {
+    margin: 0;
+    font-family: "Montserrat", sans-serif;
+    background-color: #f4f4f4;
+
+    animation: abrirPagina 0.8s ease;
+}
+
+@keyframes abrirPagina{
+
+    from{
+        opacity: 0;
+        transform: scale(1.02);
+        filter: blur(5px);
+    }
+
+    to{
+        opacity: 1;
+        transform: scale(1);
+        filter: blur(0);
+    }
+
+}
+
+/* HEADER */
+.barra {
+    background: #1f1f1f;
+    color: #ffd102;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 60px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 100px;
+}
+
+nav a {
+    color: #ffd102;
+    text-decoration: none;
+    margin-left: 30px;
+    font-weight: bold;
+    font-size: 25px;
+    position: relative;
+    
+}
+
+
+nav a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+/* HERO */
+.hero {
+    height: 90vh; /* ocupa 90% da tela */
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    padding: 100px 20px;
+
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+         url('fundo\ principal.png'); /* coloque o nome da sua imagem aqui */
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    align-items: center; /* centraliza TUDO */
+    
+     background-image: 
+        linear-gradient(
+            to bottom,
+            rgba(0,0,0,0.2) 0%,
+            rgba(0,0,0,0.5) 40%,
+            rgba(0,0,0,0.85) 75%,
+            rgba(0,0,0,1) 100%
+        ),
+        url('fundo\ principal.png');
+    
+    color: white;
+}
+
+.hero h2 {
+    font-size: 70px;
+    margin-bottom: 20px;
+}
+
+.hero button {
+    display: inline-block; /* impede ocupar tudo */
+    
+    padding: 20px 15px; /* mais alto e proporcional */
+    font-size: 30px;
+
+    width: auto; /* ESSENCIAL pra não esticar */
+    max-width: 350px; /* limite de largura */
+
+    border-radius: 15px;
+    background: #ffd102;
+    border: none;
+    cursor: pointer;
+    margin-top: 30px;
+    color: white;
+    box-shadow: 0 5px 15px rgba(255,107,0,0.4);
+}
+
+.hero button:hover {
+    background: #e6bc00;
+    font-size: 31px;
+}
+
+.servicos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin-right: 2%;
+    margin-top: 80px;
+}
+
+/* cada item */
+.item {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+
+    color: white;
+    font-size: 30px; /* maior */
+    font-weight: 600;
+}
+
+/* ícones */
+.item img {
+    width: 40px; /* tamanho maior */
+    filter: brightness(0) saturate(100%) invert(78%) sepia(90%) saturate(500%) hue-rotate(5deg); 
+    /* deixa amarelo */
+}
+
+/* linha separadora */
+.linha {
+    width: 3px;
+    height: 50px;
+    background: #ffd102;
+}
+
+/* POR QUE ESCOLHER */
+.pqsgt {
+    background: #000;
+    color: white;
+    padding: 50px;
+    font-size: 30px;
+}
+
+.pqsgt ul {
+    list-style: white, disc;
+    padding: 10px;
+}
+
+.pqsgt li {
+    margin: 25px;
+}
+
+/* CLIENTES */
+.clientes {
+    padding: 50px;
+    text-align: center;
+    font-size: 30px;
+    color: #ffffff;
+  background-image: 
+        linear-gradient(
+            to bottom,
+            rgba(0,0,0,1) 0%,      /* topo preto */
+            rgba(0,0,0,0.7) 40%,   
+            rgba(0,0,0,0.3) 100%   /* vai revelando a imagem */
+        ),
+        url('gerenciamento-de-obras.jpg');
+
+    background-size: cover;       /* cobre tudo */
+    background-position: center;  /* centraliza */
+    background-repeat: no-repeat; /* NÃO REPETE */
+}
+
+.clientes b {
+    color: #ffee00;
+}
